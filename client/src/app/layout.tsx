@@ -13,8 +13,8 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   metadataBase: new URL('https://devhubs.in'),
   title: {
-    default: "DevHubs | Learn by Building Real Projects",
-    template: "%s | DevHubs Cohort",
+    default: "DevHubs",
+    template: "%s | DevHubs",
   },
   description: "A live, guided remote cohort for student developers. Stop watching tutorials and start shipping real software with mentorship.",
   keywords: ["developer cohort", "coding bootcamp", "react course", "nextjs tutorial", "web development mentorship", "student developer community"],
