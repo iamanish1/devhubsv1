@@ -13,6 +13,7 @@ export default function ApplyPage() {
                 e.src = e.dataset.tallySrc
             }))
         };
+        // @ts-ignore
         if ("undefined" != typeof Tally) v();
         else if (d.querySelector('script[src="' + w + '"]') == null) {
             const s = d.createElement("script");
