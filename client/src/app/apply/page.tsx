@@ -7,7 +7,9 @@ export default function ApplyPage() {
     useEffect(() => {
         // Tally embed script
         const d = document, w = "https://tally.so/widgets/embed.js", v = function () {
+            // @ts-ignore
             "undefined" != typeof Tally ? Tally.loadEmbeds() : d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function (e) {
+                // @ts-ignore
                 e.src = e.dataset.tallySrc
             }))
         };
